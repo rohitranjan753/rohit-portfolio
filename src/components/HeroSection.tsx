@@ -1,5 +1,6 @@
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ghibliAvatar from "@/assets/ghibli-avatar.png";
 
 const HeroSection = () => {
   return (
@@ -14,8 +15,20 @@ const HeroSection = () => {
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
+          {/* Ghibli Avatar */}
+          <div className="mb-8 animate-fade-in">
+            <div className="relative inline-block">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/30 to-accent/30 rounded-full blur-2xl animate-pulse-glow" />
+              <img
+                src={ghibliAvatar}
+                alt="Rohit Ranjan - Ghibli Style Avatar"
+                className="relative w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-primary/30 shadow-2xl animate-float"
+              />
+            </div>
+          </div>
+
           {/* Status badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-8 animate-fade-in">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-6 animate-fade-in delay-100">
             <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
             <span className="text-sm text-muted-foreground">
               Available for opportunities
@@ -23,14 +36,14 @@ const HeroSection = () => {
           </div>
 
           {/* Name and title */}
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-slide-up">
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-slide-up delay-200">
             Hi, I'm{" "}
             <span className="text-gradient">Rohit Ranjan</span>
           </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground mb-4 animate-slide-up delay-100">
+          <p className="text-xl md:text-2xl text-muted-foreground mb-4 animate-slide-up delay-300">
             Full-Stack Mobile & Web Developer
           </p>
-          <p className="text-lg text-muted-foreground/80 mb-8 animate-slide-up delay-200 max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground/80 mb-8 animate-slide-up delay-400 max-w-2xl mx-auto">
             Specializing in <span className="text-primary">Flutter</span>,{" "}
             <span className="text-primary">React.js</span>, and{" "}
             <span className="text-primary">Node.js</span> — building innovative
@@ -38,7 +51,7 @@ const HeroSection = () => {
           </p>
 
           {/* CTA buttons */}
-          <div className="flex flex-wrap items-center justify-center gap-4 mb-12 animate-slide-up delay-300">
+          <div className="flex flex-wrap items-center justify-center gap-4 mb-12 animate-slide-up delay-500">
             <Button variant="hero" size="lg" asChild>
               <a href="#projects">View Projects</a>
             </Button>
@@ -48,7 +61,7 @@ const HeroSection = () => {
           </div>
 
           {/* Social links */}
-          <div className="flex items-center justify-center gap-4 animate-slide-up delay-400">
+          <div className="flex items-center justify-center gap-4 animate-slide-up delay-500">
             <a
               href="https://www.linkedin.com/in/rohitranjan753"
               target="_blank"
