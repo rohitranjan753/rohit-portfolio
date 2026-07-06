@@ -12,7 +12,7 @@ const ContactSection = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Handle form submission
-    const mailtoLink = `mailto:rohitgns54321@gmail.com?subject=Portfolio Contact from ${formData.name}&body=${formData.message}%0D%0A%0D%0AFrom: ${formData.email}`;
+    const mailtoLink = `mailto:rohitranjan0753@gmail.com?subject=Portfolio Contact from ${formData.name}&body=${formData.message}%0D%0A%0D%0AFrom: ${formData.email}`;
     window.open(mailtoLink);
   };
 
@@ -45,7 +45,7 @@ const ContactSection = () => {
               <h3 className="text-2xl font-semibold mb-8">Get in Touch</h3>
               
               <a
-                href="mailto:rohitgns54321@gmail.com"
+                href="mailto:rohitranjan0753@gmail.com"
                 className="flex items-center gap-4 glass-card rounded-xl p-4 hover:border-primary/30 transition-all duration-300 group"
               >
                 <div className="p-3 rounded-xl bg-primary/10 group-hover:glow-primary transition-all">
@@ -54,7 +54,7 @@ const ContactSection = () => {
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
                   <p className="font-medium group-hover:text-primary transition-colors">
-                    rohitgns54321@gmail.com
+                    rohitranjan0753@gmail.com
                   </p>
                 </div>
               </a>

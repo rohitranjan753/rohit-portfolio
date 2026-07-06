@@ -41,13 +41,12 @@ const HeroSection = () => {
             <span className="text-gradient">Rohit Ranjan</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-4 animate-slide-up delay-300">
-            Full-Stack Mobile & Web Developer
+            Flutter & Mobile Engineer
           </p>
           <p className="text-lg text-muted-foreground/80 mb-8 animate-slide-up delay-400 max-w-2xl mx-auto">
             Specializing in <span className="text-primary">Flutter</span>,{" "}
-            <span className="text-primary">React.js</span>, and{" "}
-            <span className="text-primary">Node.js</span> — building innovative
-            mobile applications and web solutions.
+            <span className="text-primary">Computer Vision</span>, and{" "}
+            <span className="text-primary">cross-platform development</span> — shipping apps to Play Store, App Store, and Microsoft Store.
           </p>
 
           {/* CTA buttons */}
@@ -79,7 +78,7 @@ const HeroSection = () => {
               <Github className="w-5 h-5 text-muted-foreground hover:text-primary" />
             </a>
             <a
-              href="mailto:rohitgns54321@gmail.com"
+              href="mailto:rohitranjan0753@gmail.com"
               className="p-3 rounded-xl glass-card hover:border-primary/50 hover:glow-primary transition-all duration-300"
             >
               <Mail className="w-5 h-5 text-muted-foreground hover:text-primary" />
